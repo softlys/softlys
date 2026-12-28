@@ -1,9 +1,9 @@
 # Web applications
 
-[All folders](https://github.com/softlys)
+[Back to profile](../../)
 
-| Repository | Purpose |
+| Project | Purpose |
 | --- | --- |
-| [nexora](https://github.com/softlys/nexora) | Track deals and validate automation workflows before execution. |
-| [vigil](https://github.com/softlys/vigil) | Compare live and replayed events through the same monitoring rules. |
-| [tab-manager-extension](https://github.com/softlys/tab-manager-extension) | Manage browser tabs from an extension. |
+| [nexora](https://github.com/softlys/nexora) | Manage sales, orders and customer records in a B2B demo. |
+| [vigil](https://github.com/softlys/vigil) | Investigate security incidents from NEXORA logs. |
+| [tab-manager-extension](https://github.com/softlys/tab-manager-extension) | Group browser tabs by domain in Opera GX. |

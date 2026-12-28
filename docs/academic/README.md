@@ -1,7 +1,7 @@
 # Academic work
 
-[All folders](https://github.com/softlys)
+[Back to profile](../../)
 
-| Repository | Purpose |
+| Project | Purpose |
 | --- | --- |
-| [face-voice-access](https://github.com/softlys/face-voice-access) | Graduation project. Control a pointer from facial landmarks and enter text with an offline dictation tool. |
+| [face-voice-access](https://github.com/softlys/face-voice-access) | Hands-free Windows input using head movements and Russian dictation. |

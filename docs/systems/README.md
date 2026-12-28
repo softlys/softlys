@@ -1,11 +1,9 @@
-# Systems & defensive security
+# Defensive security
 
-[All folders](https://github.com/softlys)
+[Back to profile](../../)
 
-| Repository | Purpose |
+| Project | Purpose |
 | --- | --- |
-| [file-integrity-monitor](https://github.com/softlys/file-integrity-monitor) | Monitor changes to files. |
-| [mini-siem](https://github.com/softlys/mini-siem) | Collect and analyze security events. |
-| [firewall-zone-manager](https://github.com/softlys/firewall-zone-manager) | Model firewall rules between network zones. |
-| [secure-file-encryption](https://github.com/softlys/secure-file-encryption) | Explore file encryption and decryption. |
-| [password-strength-checker](https://github.com/softlys/password-strength-checker) | Give local password quality feedback. |
+| [file-integrity-monitor](https://github.com/softlys/file-integrity-monitor) | Track file changes and restore backups. |
+
+[Cybersecurity Lab](https://github.com/softlys/cybersecurity-lab) — Four defensive security exercises covering log analysis, passwords, encryption and network policies.
